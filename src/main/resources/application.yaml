@@ -1,0 +1,17 @@
+spring:
+    application:
+        name: A01-M1-springwebmvc
+
+    spring:
+        datasource:
+            url: jdbc:postgresql://localhost:5432/postgres
+            username: postgres
+            password: 8133
+        driver-class-name: org.postgresql.Driver
+
+    jpa:
+        hibernate:
+            ddl-auto: create-drop
+
+server:
+    port: 1111
